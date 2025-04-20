@@ -31,6 +31,30 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 ---
 
+## 📅 Entrada 3: Importación de los Archivos (.md) al repositorio
+
+**Fecha:** Jueves 17 de abril de 2025  
+**Participantes:** Esteban, Christian, Kevin  
+**Responsable de acta:** Esteban
+
+**Resumen:**
+- Christian subió el archivo de los requisitos funcionales y no funcionales.
+- Kevin subió el archivo actores y responsabilidades del sistema.
+- Esteban subió el archivo de descripción general y justificación.
+
+---
+
+## 📅 Entrada 4: Creación de la Rúbrica de coevaluación 
+
+**Fecha:** Domingo 20 de abril de 2025  
+**Participantes:** Esteban, Christian, Kevin  
+**Responsable de acta:** Esteban
+
+**Resumen:**
+- Cada integrante subió la rubrica de evaluación correspondiente.
+
+---
+
 ## 📝 Observaciones generales
 
 - Se mantuvo una comunicación fluida mediante WhatsApp y reuniones por videollamada.
@@ -43,6 +67,8 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 ![image](https://github.com/user-attachments/assets/065139b8-39b2-411a-860d-ff45af13b31b)
 ![image](https://github.com/user-attachments/assets/b2e5dd2c-c2d8-4c7f-8093-bdebb87ad0be)
+![image](https://github.com/user-attachments/assets/f9c36a1a-450d-4180-b50d-6a818e00149d)
+
 
 
 
