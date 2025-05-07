@@ -16,6 +16,8 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 - El prototipo será realizado en Figma.
 - Se decidió usar GitHub Projects como tablero de tareas.
 
+**Anexo:**
+![image](https://github.com/user-attachments/assets/065139b8-39b2-411a-860d-ff45af13b31b)
 ---
 
 ## 📅 Entrada 2: Distribución de tareas para Fase 2
@@ -42,6 +44,8 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 - Kevin subió el archivo actores y responsabilidades del sistema.
 - Esteban subió el archivo de descripción general y justificación.
 
+**Anexo:**
+![image](https://github.com/user-attachments/assets/b2e5dd2c-c2d8-4c7f-8093-bdebb87ad0be)
 ---
 
 ## 📅 Entrada 4: Creación de la Rúbrica de coevaluación 
@@ -53,6 +57,23 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 **Resumen:**
 - Cada integrante subió la rubrica de evaluación correspondiente.
 
+**Anexo:**
+![image](https://github.com/user-attachments/assets/f9c36a1a-450d-4180-b50d-6a818e00149d)
+---
+
+## 📅 Entrada 5: Planificación Correspondiente a la Fase (3, 4, 5)
+
+**Fecha:** Martes 06 de mayo de 2025  
+**Participantes:** Esteban, Christian, Kevin  
+**Responsable de acta:** Esteban
+
+**Resumen:**
+- Se crearon las tareas correspondientes siendo cada una de ellas asignadas a cada integrante.
+- Se definió la plataforma utilizar para cada uno de los diagramas.
+
+**Anexo:**
+![image](https://github.com/user-attachments/assets/569179e6-2d72-4476-8987-bf444e5e3fc0)
+
 ---
 
 ## 📝 Observaciones generales
@@ -63,11 +84,11 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 ---
 
-## 📝 Anexos
 
-![image](https://github.com/user-attachments/assets/065139b8-39b2-411a-860d-ff45af13b31b)
-![image](https://github.com/user-attachments/assets/b2e5dd2c-c2d8-4c7f-8093-bdebb87ad0be)
-![image](https://github.com/user-attachments/assets/f9c36a1a-450d-4180-b50d-6a818e00149d)
+
+
+
+
 
 
 
