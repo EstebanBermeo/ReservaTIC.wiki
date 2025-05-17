@@ -78,7 +78,7 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 ## 📅 Entrada 6: Creación de los Diagramas
 
-**Fecha:** Martes 15 de mayo de 2025  
+**Fecha:** Jueves 15 de mayo de 2025  
 **Participantes:** Esteban, Kevin, Christian  
 **Responsable de acta:** Esteban
 
@@ -92,7 +92,7 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 ## 📅 Entrada 7: Realización del Prototipo
 
-**Fecha:** Martes 16 de mayo de 2025  
+**Fecha:** Viernes 16 de mayo de 2025  
 **Participantes:** Esteban, Kevin, Christian  
 **Responsable de acta:** Esteban
 
@@ -103,6 +103,23 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 **Anexo:**
 ![WhatsApp Image 2025-05-16 at 22 42 14](https://github.com/user-attachments/assets/15b99062-27c8-4588-827a-ac64c209571f)
+
+---
+
+## 📅 Entrada 8: Creación del PDF de la Solución del Proyecto
+
+**Fecha:** Sábado 17 de mayo de 2025  
+**Participantes:** Esteban, Kevin, Christian  
+**Responsable de acta:** Esteban
+
+**Resumen:**
+- Se realizo la creación del archivo (.PDF) que contiene la solución del Proyecto.
+- Se creo el archivo de Justificación.md y Modelo_Datos.md.
+- Se subió el video con la presentación del prototipo funcional.
+- Se desarrollaron los archivos (.md) de la rubrica de coevaluación de cada uno de los participantes del proyecto. 
+
+**Anexo:**
+![image](https://github.com/user-attachments/assets/2ea9af8f-9eef-4e80-b198-feceaa647856)
 
 ---
 
