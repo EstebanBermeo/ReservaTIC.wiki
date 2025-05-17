@@ -76,6 +76,36 @@ Esta bitácora tiene como objetivo registrar los acuerdos, decisiones, avances y
 
 ---
 
+## 📅 Entrada 6: Creación de los Diagramas
+
+**Fecha:** Martes 15 de mayo de 2025  
+**Participantes:** Esteban, Kevin, Christian  
+**Responsable de acta:** Esteban
+
+**Resumen:**
+- Se realizo la creación del diagrama de (clase, secuencia, estado, despliegue y componentes).
+
+**Anexo:**
+![WhatsApp Image 2025-05-15 at 20 30 44](https://github.com/user-attachments/assets/c9f0ec75-171e-42e6-8e96-f888304edcae)
+
+---
+
+## 📅 Entrada 7: Realización del Prototipo
+
+**Fecha:** Martes 16 de mayo de 2025  
+**Participantes:** Esteban, Kevin, Christian  
+**Responsable de acta:** Esteban
+
+**Resumen:**
+- Se realizo la creación de los archivos (.html) de cada una de las vistas del proyecto.
+- Se realizo la creación del archivo (.CSS) para los estilos de cada vista del proyecto.
+- Se subió todo el proyecto con sus vistas y estilos a la plataforma de despliegue denominada NETLIFY.
+
+**Anexo:**
+![WhatsApp Image 2025-05-16 at 22 42 14](https://github.com/user-attachments/assets/15b99062-27c8-4588-827a-ac64c209571f)
+
+---
+
 ## 📝 Observaciones generales
 
 - Se mantuvo una comunicación fluida mediante WhatsApp y reuniones por videollamada.
